@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Secure Product Verification System</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,100,300,700" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Your Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+      body {
+        background: #f2f4f8;
+        font-family: 'Roboto', sans-serif;
+      }
+
+      .navbar-brand span {
+        font-size: 14px;
+        display: block;
+        color: #ccc;
+      }
+
+      /* Modern Connect Wallet Button */
+      #connectWallet {
+        background: linear-gradient(135deg, #00bcd4, #2196f3);
+        border: none;
+        color: #fff;
+        font-weight: 600;
+        padding: 10px 25px;
+        border-radius: 30px;
+        margin-top: 15px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 188, 212, 0.4);
+      }
+
+      #connectWallet:hover {
+        background: linear-gradient(135deg, #2196f3, #00bcd4);
+        transform: scale(1.05);
+        box-shadow: 0 6px 18px rgba(0, 188, 212, 0.5);
+      }
+
+      #walletAddress {
+        margin-top: 10px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .dashboard-header {
+        text-align: center;
+        margin: 60px 0 30px;
+      }
+
+      .dashboard-header h1 {
+        font-size: 40px;
+        font-weight: 700;
+        color: #2c3e50;
+      }
+
+      .dashboard-header p {
+        color: #6c757d;
+        font-size: 18px;
+        margin-top: 10px;
+      }
+
+      .card {
+        border-radius: 15px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        background: #ffffff;
+        padding: 30px 20px;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .card-icon {
+        font-size: 45px;
+        color: #17a2b8;
+        margin-bottom: 15px;
+      }
+
+      .card h4 {
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .card p {
+        font-size: 15px;
+        color: #555;
+      }
+
+      .stat-box {
+        padding: 25px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #eceff1, #ffffff);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .stat-box h5 {
+        font-weight: 600;
+        font-size: 17px;
+        color: #333;
+      }
+
+      .stat-box h3 {
+        color: #007bff;
+        font-size: 28px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Header Section -->
+    <section class="ftco-section">
+      <div class="container-fluid px-md-5">
+        <div class="row justify-content-between">
+          <div class="col-md-8 order-md-last">
+            <div class="row">
+              <div class="col-md-6 text-center">
+                <a class="navbar-brand" href="index.html">Secure Product Verification System <span>through Blockchain</span></a>
+                <button id="connectWallet">Connect Wallet</button>
+                <p id="walletAddress"></p>
+              </div>
+              <div class="col-md-6 d-md-flex justify-content-end mb-md-0 mb-3">
+                <form action="#" class="searchform order-lg-last">
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex">
+            <div class="social-media"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav">
+            <span class="fa fa-bars"></span> Menu
+          </button>
+          <div class="collapse navbar-collapse" id="ftco-nav">
+            <ul class="navbar-nav m-auto">
+              <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+              <li class="nav-item"><a href="manufacturer.html" class="nav-link">Manufacturer</a></li>
+              <li class="nav-item"><a href="seller.html" class="nav-link">Seller</a></li>
+              <li class="nav-item"><a href="consumer.html" class="nav-link">Consumer</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </section>
+
+    <!-- Dashboard Content -->
+    <div class="container-fluid px-md-5">
+      <div class="dashboard-header">
+        <h1>Welcome to Your Dashboard</h1>
+        <p>Blockchain-powered platform to ensure product authenticity</p>
+      </div>
+
+      <!-- Dashboard Cards -->
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <i class="fa fa-industry card-icon"></i>
+            <h4>Manufacturer Panel</h4>
+            <p>Register and secure your products on a tamper-proof blockchain ledger.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <i class="fa fa-shield card-icon"></i>
+            <h4>Blockchain Security</h4>
+            <p>All product transactions are permanently recorded and verifiable.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <i class="fa fa-qrcode card-icon"></i>
+            <h4>QR Code Verification</h4>
+            <p>Consumers can scan and verify product authenticity instantly.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Section -->
+      <div class="row">
+        <div class="col-md-4">
+          <div class="stat-box">
+            <h5>Registered Manufacturers</h5>
+            <h3>128</h3>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="stat-box">
+            <h5>Verified Products</h5>
+            <h3>8,523</h3>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="stat-box">
+            <h5>Blockchain Transactions</h5>
+            <h3>22,490</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/web3.min.js"></script>
+    <script src="js/truffle-contract.js"></script>
+  </body>
+</html>
